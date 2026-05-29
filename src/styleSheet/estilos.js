@@ -1,0 +1,82 @@
+import { StyleSheet } from 'react-native';
+
+export const estilos = StyleSheet.create({
+    fundo: {
+        flex: 1,
+        backgroundColor: '#1a2a3a', 
+        alignItems: 'center',
+        justifyContent: 'center',
+        width: '100%',
+        height: '100%',
+    },
+    cabecalho: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: '#FFFFFF',
+        width: 360,
+        paddingTop: 40,
+        paddingHorizontal: 20,
+        paddingBottom: 20,
+        borderTopLeftRadius: 30,
+        borderTopRightRadius: 30,
+    },
+    corpo: {
+        backgroundColor: '#FFFFFF',
+        width: 360,
+        height: 320, 
+        paddingHorizontal: 25,
+        paddingVertical: 10,
+    },
+    rodape: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        backgroundColor: '#FFFFFF',
+        width: 360,
+        paddingHorizontal: 30,
+        paddingBottom: 40,
+        borderBottomLeftRadius: 30,
+        borderBottomRightRadius: 30,
+    },
+    titulo: {
+        fontSize: 28,
+        fontWeight: 'bold',
+        color: '#1a2a3a', 
+    },
+    subtitulo: {
+        fontSize: 18,
+        fontWeight: 'bold',
+        color: '#1a2a3a',
+        marginTop: 15,
+        marginBottom: 5,
+    },
+    texto: {
+        fontSize: 14,
+        color: '#333333',
+        lineHeight: 20,
+    },
+    texto2: {
+        fontSize: 14,
+        color: '#d80000',
+        lineHeight: 20,
+    },
+    botoes: {
+        width: 180,
+        paddingVertical: 10,
+        marginVertical: 6,
+        borderRadius: 20,
+        borderWidth: 2,
+        borderColor: '#1a2a3a',
+        alignItems: 'center',
+        justifyContent: 'center',
+    },
+    botaoVoltar: {
+        paddingVertical: 4,
+        paddingHorizontal: 12,
+        borderRadius: 15,
+        borderWidth: 1,
+        borderColor: '#1a2a3a',
+        backgroundColor: '#FFFFFF',
+        alignItems: 'center',
+        justifyContent: 'center',
+    }
+});
